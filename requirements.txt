@@ -1,0 +1,7 @@
+# Core cryptography library (fixes the 'Crypto' module error)
+pycryptodome==3.21.0
+
+# Optional but common additions for crypto/web projects:
+# cryptography==42.0.5      # Alternative robust crypto library (if needed)
+# requests==2.31.0          # For making HTTP requests
+# python-dotenv==1.0.1      # For managing environment variables/secrets
